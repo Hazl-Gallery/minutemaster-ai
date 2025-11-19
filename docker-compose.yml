@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  minutemaster-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        GEMINI_API_KEY: ${GEMINI_API_KEY}
+    container_name: minutemaster-ai
+    ports:
+      - "3001:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+

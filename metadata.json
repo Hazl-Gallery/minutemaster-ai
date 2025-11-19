@@ -1,0 +1,7 @@
+{
+  "name": "MinuteMaster AI",
+  "description": "A smart meeting recorder that transcribes audio in real-time and generates concise minutes using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
